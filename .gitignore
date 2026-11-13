@@ -1,0 +1,47 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-*
+*.sqlite-*
+
+# JavaScript build and dependencies
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Rust / Tauri build output
+target/
+Cargo.toml.backup
+
+# Obsolete outer Tauri tree; active desktop config is NEXUSTRADE/src-tauri/
+/src-tauri/
+
+# Local legacy database location / obsolete frontend lockfile
+/server/NEXUSTRADE/
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Agent-specific working notes
+antigravity.txt
+codex.md
+hermes.txt
+opencode.txt
+NexusTrade\ Day\ Trader.md
+NexusTrade\ Master\ Project.md

@@ -1,0 +1,75 @@
+/* NexusTrade Minimal — Dark Graphite & Slate Theme */
+:root {
+  /* Color Palette — Professional Dark Graphite */
+  --bg-app: #0b0e12;
+  --bg-primary: #10141a;
+  --bg-surface: #151a21;
+  --bg-surface-elevated: #1c232d;
+  --bg-surface-hover: #252e3a;
+  --bg-surface-active: #2b3944;
+  --bg-input: #11161d;
+
+  /* Borders — Sleek, ultra-minimal slate borders */
+  --border-subtle: #222a33;
+  --border-default: #303a46;
+  --border-strong: #465463;
+  --border-focus: #43c59e;
+
+  /* Text Colors — Soft white and graded slates */
+  --text-primary: #f1f4f2;
+  --text-secondary: #a4b0ad;
+  --text-muted: #77827f;
+  --text-disabled: #545f5c;
+  --text-inverse: #09110e;
+
+  /* Muted Teal Positive (Profits / Buy / Bullish) */
+  --color-positive: #58c9a1;
+  --color-positive-hover: #43b68f;
+  --color-positive-bg: rgba(88, 201, 161, 0.09);
+  --color-positive-border: rgba(88, 201, 161, 0.25);
+  
+  /* Muted Coral Negative (Loss / Sell / Bearish) */
+  --color-negative: #fb7185;
+  --color-negative-hover: #f43f5e;
+  --color-negative-bg: rgba(251, 113, 133, 0.08);
+  --color-negative-border: rgba(251, 113, 133, 0.25);
+
+  /* Subtle Amber (Mock Warnings / Caution) */
+  --color-warning: #eab308;
+  --color-warning-bg: rgba(234, 179, 8, 0.07);
+  --color-warning-border: rgba(234, 179, 8, 0.22);
+
+  /* Slate Cyan Info */
+  --color-info: #38bdf8;
+  --color-info-bg: rgba(56, 189, 248, 0.08);
+  --color-info-border: rgba(56, 189, 248, 0.22);
+
+  /* Terminal Brand Accent */
+  --color-accent: #58c9a1;
+  --color-accent-bg: rgba(88, 201, 161, 0.12);
+
+  /* Operating Modes */
+  --mode-off: #64748b;
+  --mode-hybrid: #38bdf8;
+  --mode-dedicated: #a78bfa;
+
+  /* Clean Typography with high-quality Linux & web fallbacks */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Liberation Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', 'Liberation Mono', 'Roboto Mono', monospace;
+
+  /* Sizing & Spacing */
+  --header-height: 68px;
+  --statusbar-height: 36px;
+  --sidebar-width: 248px;
+  --sidebar-collapsed-width: 72px;
+
+  /* Radii */
+  --radius-xs: 5px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* Transitions */
+  --transition-fast: 100ms ease;
+  --transition-normal: 160ms ease;
+}

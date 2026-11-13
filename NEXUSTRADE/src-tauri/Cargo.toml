@@ -1,0 +1,17 @@
+[package]
+name = "nexustrade"
+version = "0.1.0"
+description = "NexusTrade Desktop Application"
+authors = ["NexusTrade Team"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+tauri = { version = "2", features = [] }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]

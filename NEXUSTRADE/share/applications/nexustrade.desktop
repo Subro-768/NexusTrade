@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=NexusTrade
+GenericName=Market Research Terminal
+Comment=Local market research and paper trading
+Exec=/home/subro/Documents/APPS/NEXUSTRADE/NEXUSTRADE/scripts/launch_nexustrade.sh
+Icon=/home/subro/Documents/APPS/NEXUSTRADE/NEXUSTRADE/assets/nexustrade.svg
+Terminal=true
+Categories=Finance;Office;
+StartupNotify=true
