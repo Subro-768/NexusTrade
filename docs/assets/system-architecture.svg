@@ -7,7 +7,7 @@
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#76DCC1"/></marker>
     <style>
       .title{font:700 30px Inter,Segoe UI,sans-serif;fill:#E8EEF7}.sub{font:400 15px Inter,Segoe UI,sans-serif;fill:#AAB8CC}
-      .h{font:700 18px Inter,Segoe UI,sans-serif;fill:#E8EEF7}.t{font:400 14px Inter,Segoe UI,sans-serif;fill:#C4D0E0}.small{font:600 12px Inter,Segoe UI,sans-serif;fill:#78E0C5;letter-spacing:1px}
+      .h{font:700 18px Inter,Segoe UI,sans-serif;fill:#E8EEF7}.t{font:400 14px Inter,Segoe UI,sans-serif;fill:#C4D0E0}.small{font:600 12px Inter,Segoe UI,sans-serif;fill:#78E0C5;letter-spacing:1px}.connector{font:600 9px Inter,Segoe UI,sans-serif;fill:#78E0C5;letter-spacing:.3px}
       .card{fill:#172235;stroke:#34435C;stroke-width:1.5}.inner{fill:#111B2B;stroke:#31425C;stroke-width:1}.line{stroke:#76DCC1;stroke-width:3;fill:none;marker-end:url(#arrow)}
     </style>
   </defs>
@@ -30,7 +30,7 @@
   <text x="96" y="487" class="t">http://127.0.0.1:8765</text>
 
   <path d="M378 339h74" class="line"/>
-  <text x="390" y="320" class="small">LOCAL HTTP</text>
+  <text x="421" y="320" text-anchor="middle" class="connector">LOCAL HTTP</text>
 
   <rect x="464" y="132" width="326" height="420" rx="18" class="card"/>
   <text x="490" y="170" class="small">LOCAL SERVICE</text>
