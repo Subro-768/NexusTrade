@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
+  <title id="title">NexusTrade paper order review</title>
+  <desc id="desc">Five steps: request a preview, check quote and account, review the exact order, explicitly confirm, and revalidate and atomically record a simulated fill.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#76DCC1"/></marker>
+    <style>
+      .title{font:700 28px Inter,Segoe UI,sans-serif;fill:#E8EEF7}.sub{font:400 14px Inter,Segoe UI,sans-serif;fill:#AAB8CC}
+      .num{font:700 12px Inter,Segoe UI,sans-serif;fill:#0B1220}.h{font:700 17px Inter,Segoe UI,sans-serif;fill:#E8EEF7}.t{font:400 13px Inter,Segoe UI,sans-serif;fill:#C4D0E0}
+      .card{fill:#172235;stroke:#34435C;stroke-width:1.5}.arrow{stroke:#76DCC1;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="410" rx="24" fill="url(#bg)"/>
+  <text x="48" y="60" class="title">Paper order · review before every simulated fill</text>
+  <text x="48" y="88" class="sub">Preview is read-only; confirmation is explicit; the server validates again before recording.</text>
+  <g transform="translate(48 128)">
+    <rect width="192" height="178" rx="16" class="card"/>
+    <circle cx="28" cy="30" r="14" fill="#56D6B1"/><text x="24" y="34" class="num">1</text>
+    <text x="22" y="76" class="h">Request preview</text>
+    <text x="22" y="108" class="t">Instrument, side,</text><text x="22" y="130" class="t">quantity, order type</text>
+  </g>
+  <path d="M246 217h44" class="arrow"/>
+  <g transform="translate(300 128)">
+    <rect width="192" height="178" rx="16" class="card"/>
+    <circle cx="28" cy="30" r="14" fill="#56D6B1"/><text x="24" y="34" class="num">2</text>
+    <text x="22" y="76" class="h">Server checks</text>
+    <text x="22" y="108" class="t">Fresh quote, cash or</text><text x="22" y="130" class="t">position, quantity cap</text>
+  </g>
+  <path d="M498 217h44" class="arrow"/>
+  <g transform="translate(552 128)">
+    <rect width="192" height="178" rx="16" class="card"/>
+    <circle cx="28" cy="30" r="14" fill="#56D6B1"/><text x="24" y="34" class="num">3</text>
+    <text x="22" y="76" class="h">User reviews</text>
+    <text x="22" y="108" class="t">Exact order, estimated</text><text x="22" y="130" class="t">price, and risk checks</text>
+  </g>
+  <path d="M750 217h44" class="arrow"/>
+  <g transform="translate(804 128)">
+    <rect width="144" height="178" rx="16" class="card"/>
+    <circle cx="28" cy="30" r="14" fill="#56D6B1"/><text x="24" y="34" class="num">4</text>
+    <text x="22" y="76" class="h">Confirm</text>
+    <text x="22" y="108" class="t">Explicit user</text><text x="22" y="130" class="t">action required</text>
+  </g>
+  <path d="M954 217h44" class="arrow"/>
+  <g transform="translate(1008 128)">
+    <rect width="144" height="178" rx="16" class="card"/>
+    <circle cx="28" cy="30" r="14" fill="#56D6B1"/><text x="24" y="34" class="num">5</text>
+    <text x="22" y="76" class="h">Record</text>
+    <text x="22" y="108" class="t">Recheck + atomic</text><text x="22" y="130" class="t">SQLite transaction</text>
+  </g>
+  <text x="48" y="358" class="sub">No broker API is present. No real order is sent.</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+  <title id="title">NexusTrade system architecture</title>
+  <desc id="desc">The React desktop client communicates with a loopback FastAPI service. The service uses mock market data and a canonical SQLite paper ledger. Local AI is optional and disabled by default.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#0B1220"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#56D6B1"/><stop offset="1" stop-color="#4BA3F2"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#76DCC1"/></marker>
+    <style>
+      .title{font:700 30px Inter,Segoe UI,sans-serif;fill:#E8EEF7}.sub{font:400 15px Inter,Segoe UI,sans-serif;fill:#AAB8CC}
+      .h{font:700 18px Inter,Segoe UI,sans-serif;fill:#E8EEF7}.t{font:400 14px Inter,Segoe UI,sans-serif;fill:#C4D0E0}.small{font:600 12px Inter,Segoe UI,sans-serif;fill:#78E0C5;letter-spacing:1px}
+      .card{fill:#172235;stroke:#34435C;stroke-width:1.5}.inner{fill:#111B2B;stroke:#31425C;stroke-width:1}.line{stroke:#76DCC1;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="660" rx="24" fill="url(#bg)"/>
+  <text x="54" y="62" class="title">NexusTrade · Local application architecture</text>
+  <text x="54" y="91" class="sub">One desktop client · one loopback API · one canonical paper ledger</text>
+
+  <rect x="52" y="132" width="326" height="420" rx="18" class="card"/>
+  <text x="78" y="170" class="small">DESKTOP APP</text>
+  <text x="78" y="204" class="h">React + TypeScript</text>
+  <text x="78" y="232" class="t">Dashboard · markets · watchlist</text>
+  <text x="78" y="256" class="t">Portfolio · charts · research</text>
+  <text x="78" y="280" class="t">Paper trading · trade history</text>
+  <rect x="78" y="316" width="274" height="72" rx="12" class="inner"/>
+  <text x="96" y="345" class="h">Tauri 2 shell</text>
+  <text x="96" y="369" class="t">CSP + navigation guard</text>
+  <rect x="78" y="410" width="274" height="96" rx="12" class="inner"/>
+  <text x="96" y="440" class="h">API client</text>
+  <text x="96" y="464" class="t">Schema checks · loopback only</text>
+  <text x="96" y="487" class="t">http://127.0.0.1:8765</text>
+
+  <path d="M378 339h74" class="line"/>
+  <text x="390" y="320" class="small">LOCAL HTTP</text>
+
+  <rect x="464" y="132" width="326" height="420" rx="18" class="card"/>
+  <text x="490" y="170" class="small">LOCAL SERVICE</text>
+  <text x="490" y="204" class="h">FastAPI</text>
+  <text x="490" y="232" class="t">Loopback-bound · request validation</text>
+  <rect x="490" y="260" width="274" height="76" rx="12" class="inner"/>
+  <text x="508" y="290" class="h">Market data</text>
+  <text x="508" y="315" class="t">Provider contract · mock default</text>
+  <rect x="490" y="354" width="274" height="76" rx="12" class="inner"/>
+  <text x="508" y="384" class="h">Paper + risk services</text>
+  <text x="508" y="409" class="t">Preview · explicit confirm · recheck</text>
+  <rect x="490" y="448" width="274" height="76" rx="12" class="inner"/>
+  <text x="508" y="478" class="h">Research + optional AI</text>
+  <text x="508" y="503" class="t">AI disabled by default</text>
+
+  <path d="M790 339h74" class="line"/>
+  <text x="801" y="320" class="small">SQLITE</text>
+
+  <rect x="876" y="132" width="272" height="420" rx="18" class="card"/>
+  <text x="902" y="170" class="small">LOCAL PERSISTENCE</text>
+  <text x="902" y="204" class="h">SQLite</text>
+  <text x="902" y="232" class="t">User app-data directory</text>
+  <rect x="902" y="266" width="220" height="62" rx="12" class="inner"/>
+  <text x="920" y="292" class="h">accounts</text><text x="920" y="315" class="t">canonical balance</text>
+  <rect x="902" y="344" width="220" height="62" rx="12" class="inner"/>
+  <text x="920" y="370" class="h">orders + fills</text><text x="920" y="393" class="t">append-only history</text>
+  <rect x="902" y="422" width="220" height="62" rx="12" class="inner"/>
+  <text x="920" y="448" class="h">positions + risk</text><text x="920" y="471" class="t">transactional updates</text>
+  <text x="902" y="520" class="small">LEGACY WALLET: READ-ONLY</text>
+
+  <rect x="52" y="582" width="1096" height="42" rx="12" fill="#102A2A" stroke="#255C52"/>
+  <circle cx="77" cy="603" r="6" fill="#56D6B1"/>
+  <text x="95" y="609" class="t">Research and simulated orders only. No broker connection or real-money execution.</text>
+</svg>
